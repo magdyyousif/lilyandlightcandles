@@ -5,6 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Lily &amp; Light — Natural, Low-Chemical Home Fragrance | lilyandlightcandles.com</title>
   <meta name="description" content="Small-batch, phthalate-free soy candles, alcohol-free room sprays, DPG-free reed diffusers, and natural car air fresheners thoughtfully crafted by Lily &amp; Light." />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta property="og:title" content="Lily &amp; Light — Natural, Low-Chemical Home Fragrance" />
+  <meta property="og:image" content="https://lilyandlightcandles.com/assets/company_logo_512.png" />
+  <meta name="theme-color" content="#FCF7EE" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
@@ -819,7 +827,7 @@
 
     const PRODUCTS = [
       {
-        sku: "BND-003",
+        id: "winter-gnome-reindeer-bouquet",
         name: "Winter Gnome & Reindeer Candle Bouquet",
         subtitle: "Black Coral & Moss · Plant-Based Coconut-Soy Wax Hatbox",
         category: "holiday-bouquets",
@@ -835,7 +843,7 @@
         description: "A whimsical winter tablescape scented in cool, atmospheric Black Coral & Moss. Hand-poured with ultra-clean, plant-based coconut-soy wax for a rich, lingering throw unlit or burned on a heat-safe dish."
       },
       {
-        sku: "BND-004",
+        id: "holy-family-nativity-bouquet",
         name: "Holy Family & Angel Nativity Bouquet",
         subtitle: "Black Coral & Moss · Plant-Based Coconut-Soy Wax Hatbox",
         category: "holiday-bouquets",
@@ -851,7 +859,7 @@
         description: "Celebrate the serenity of the season with our handcrafted Nativity hatbox scented in Black Coral & Moss—combining refined coastal-botanical fragrance with dye-free, low-chemical craftsmanship."
       },
       {
-        sku: "BND-005",
+        id: "crimson-box-holiday-bouquet",
         name: "Deluxe Crimson Box Holiday Bouquet",
         subtitle: "Egyptian Amber · 6-Piece Plant-Based Coconut-Soy Gift Box",
         category: "holiday-bouquets",
@@ -867,7 +875,7 @@
         description: "Our most abundant holiday showstopper scented in warm, grounding Egyptian Amber. Six sculpted botanical and winter pieces crafted with ultra-clean, toxin-free ingredients."
       },
       {
-        sku: "BND-006",
+        id: "sacred-nativity-manger-bouquet",
         name: "Sacred Nativity Manger Candle Bouquet",
         subtitle: "Egyptian Amber · Plant-Based Coconut-Soy Wax Centerpiece",
         category: "holiday-bouquets",
@@ -883,7 +891,7 @@
         description: "An heirloom-inspired Nativity stable carved in creamy plant-based coconut-soy wax and scented in opulent, comforting Egyptian Amber—pure, clean, and gift-ready."
       },
       {
-        sku: "SPR-003",
+        id: "sea-salt-orchid-room-spray",
         name: "Sea Salt & Orchid Glass Room Spray",
         subtitle: "Alcohol-Free Mist · Frosted Glass & Bamboo Bottle · 4 fl oz",
         category: "room-sprays",
@@ -899,7 +907,7 @@
         description: "An instant coastal spa refresh in our reusable frosted glass bottle topped with a natural bamboo collar. Alcohol-free and aerosol-free so you can mist pillows, curtains, and bathrooms with peace of mind."
       },
       {
-        sku: "SPR-002",
+        id: "black-violet-saffron-room-spray",
         name: "Black Violet & Saffron Glass Room Spray",
         subtitle: "Alcohol-Free Mist · Frosted Glass & Bamboo Bottle · 4 fl oz",
         category: "room-sprays",
@@ -915,7 +923,7 @@
         description: "Velvety dark violet petals layered with luminous golden saffron, crisp bergamot, and grounding vetiver—bottled in frosted glass with a natural bamboo collar."
       },
       {
-        sku: "SPR-001",
+        id: "azura-room-spray",
         name: "Azura Glass Room Spray",
         subtitle: "Alcohol-Free Mist · Frosted Glass & Bamboo Bottle · 4 fl oz",
         category: "room-sprays",
@@ -931,7 +939,7 @@
         description: "Crisp sunlit marine air meets sheer white botanicals in our frosted glass apothecary bottle. Azura brightens entryways, bedrooms, and soft linens with effortless calm."
       },
       {
-        sku: "CAR-001",
+        id: "sea-salt-orchid-car-freshener",
         name: "Sea Salt & Orchid Car Freshener",
         subtitle: "Natural Hanging Wood-Cap Diffuser · 8 ml",
         category: "car-fresheners",
@@ -947,7 +955,7 @@
         description: "Turn daily drives into a calm coastal retreat. Tip the glass bottle briefly to saturate the wooden cap for gentle, steady fragrance—never cloying or artificial."
       },
       {
-        sku: "CAR-002",
+        id: "azura-car-freshener",
         name: "Azure Car Freshener",
         subtitle: "Natural Hanging Wood-Cap Diffuser · 8 ml",
         category: "car-fresheners",
@@ -963,7 +971,7 @@
         description: "Breezy, crisp, and effortlessly clean. Designed for commuters who love fresh, spa-like fragrance without headache-inducing synthetic sprays."
       },
       {
-        sku: "CND-001",
+        id: "white-orris-sandalwood-candle",
         name: "White Orris & Sandalwood Soy-Coconut Candle",
         subtitle: "New Luxury Label · Frosted Glass Jar · 8.5 oz",
         category: "candles",
@@ -979,7 +987,7 @@
         description: "Quiet, grounding luxury—powdery white iris root and creamy sandalwood woven with subtle fig leaf in our newly labeled frosted glass apothecary jar."
       },
       {
-        sku: "CND-002",
+        id: "jasmine-black-sea-candle",
         name: "Jasmine & Black Sea Soy-Coconut Candle",
         subtitle: "New Luxury Label · Frosted Glass Jar · 8.5 oz",
         category: "candles",
@@ -995,7 +1003,7 @@
         description: "Luminous white jasmine petals meet the deep, mysterious warmth of dark amber and sea mist in our upgraded frosted apothecary tumbler."
       },
       {
-        sku: "CND-007",
+        id: "christmas-wonderland-candle",
         name: "Christmas Wonderland · Egyptian Amber Candle",
         subtitle: "Holiday Edition · Frosted Glass Jar · 8.5 oz",
         category: "candles",
@@ -1011,7 +1019,7 @@
         description: "Warm, opulent holiday comfort—rich Egyptian Amber layered with smooth sandalwood and tonka bean inside a festive frosted glass jar."
       },
       {
-        sku: "CND-008",
+        id: "teddy-bear-sculpted-candle",
         name: "Teddy Bear with Balloons Sculpted Candle",
         subtitle: "Plant-Based Coconut-Soy Wax · In Keepsake L&L Window Box",
         category: "sculpted-candles",
@@ -1028,7 +1036,7 @@
         description: "An adorably detailed sculpted teddy bear hugging a cluster of balloons in creamy natural ivory wax—nestled on ivory crinkle paper inside our keepsake scalloped L&L window gift box."
       },
       {
-        sku: "CND-009",
+        id: "snowman-snowflake-sculpted-candle",
         name: "Cozy Snowman & Snowflake Sculpted Candle",
         subtitle: "Plant-Based Coconut-Soy Wax · In Keepsake L&L Window Box",
         category: "sculpted-candles",
@@ -1045,7 +1053,7 @@
         description: "Cozy winter charm poured in pure creamy ivory wax—featuring a knit beanie, scarf, mittens, and delicate snowflake, individually boxed for holiday tables, mantels, and stocking stuffers."
       },
       {
-        sku: "CND-010",
+        id: "sleeping-baby-sculpted-candle",
         name: "Sleeping Baby on Pillow Sculpted Candle",
         subtitle: "Plant-Based Coconut-Soy Wax · In Keepsake L&L Window Box",
         category: "sculpted-candles",
@@ -1062,7 +1070,7 @@
         description: "Celebrate a precious new arrival with a serene, heirloom-inspired sleeping baby keepsake poured in ultra-clean plant-based wax—perfect for baby showers, christenings, and nursery gifts."
       },
       {
-        sku: "CND-011",
+        id: "nativity-sculpted-candle",
         name: "Nativity Manger Scene Sculpted Candle",
         subtitle: "Plant-Based Coconut-Soy Wax · In Keepsake L&L Window Box",
         category: "sculpted-candles",
@@ -1079,7 +1087,7 @@
         description: "A meaningful seasonal centerpiece depicting the Holy Family beneath the Bethlehem star—hand-poured in natural creamy ivory wax and individually packaged in our keepsake window box."
       },
       {
-        sku: "CND-012",
+        id: "winter-gnome-sculpted-candle",
         name: "Winter Gnome Sculpted Candle",
         subtitle: "Plant-Based Coconut-Soy Wax · In Keepsake L&L Window Box",
         category: "sculpted-candles",
@@ -1096,7 +1104,7 @@
         description: "Minimalist Nordic winter whimsy—hand-poured in creamy dye-free coconut-soy wax with snowflake-carved details and presented in our signature matte-white keepsake window box."
       },
       {
-        sku: "CND-013",
+        id: "rose-bouquet-sculpted-candle",
         name: "Sculpted Rose Bouquet Gift Candle",
         subtitle: "Plant-Based Coconut-Soy Wax · In Keepsake L&L Window Box",
         category: "sculpted-candles",
@@ -1113,7 +1121,7 @@
         description: "A timeless ivory rose bouquet that never wilts—hand-poured with pure plant-based coconut-soy wax and nestled in soft crinkle paper inside our scalloped L&L window gift box."
       },
       {
-        sku: "DIF-004",
+        id: "square-amber-reed-diffuser",
         name: "Square Amber Glass Reed Diffuser",
         subtitle: "Brushed Gold Collar · 4 Clean Scents · 6 fl oz (177 ml)",
         category: "diffusers",
@@ -1129,7 +1137,7 @@
         description: "Warm, effortless flame-free home fragrance in a sculptural heavy square amber glass bottle finished with a brushed gold collar. Available in 4 signature clean scents—Sunwashed, Jasmine, Sea Salt & Orchid, and White Copal & Bergamot (sold individually)."
       },
       {
-        sku: "DIF-005",
+        id: "round-frosted-reed-diffuser",
         name: "Round Frosted Glass Reed Diffuser",
         subtitle: "Matte Apothecary Vessel · 4 Clean Scents · 6 fl oz (177 ml)",
         category: "diffusers",
@@ -1145,7 +1153,7 @@
         description: "Calm, spa-inspired minimalism meets continuous flame-free fragrance. Hand-poured into a velvety round frosted matte glass bottle in your choice of Sea Salt & Orchid, Sunwashed, Jasmine, or White Copal & Bergamot (sold individually)."
       },
       {
-        sku: "BND-001",
+        id: "signature-soy-candle-trio",
         name: "Signature Soy Candle Trio",
         subtitle: "3 × 8.5 oz Curated Discovery Gift Set",
         category: "gift-sets",
@@ -1161,7 +1169,7 @@
         description: "Experience the heart of Lily & Light in one curated trio with our new luxury labels: White Orris & Sandalwood, Jasmine & Black Sea, and Christmas Wonderland (Egyptian Amber)."
       },
       {
-        sku: "CND-004",
+        id: "holiday-tree-gnome-set",
         name: "Holiday Tree & Gnome Candle Set",
         subtitle: "Sculpted Soy Wax Seasonal Duo",
         category: "gift-sets",
@@ -1195,7 +1203,7 @@
         intensity: 4,
         story: "Cool, refined, and quietly restorative—like moonlit ocean air drifting over green moss, infused with natural sweet orange, patchouli, nootka tree, and eucalyptus essential oils.",
         notes: { top: "Marine, Camphor, Hint of Pineapple", heart: "Lavender, Green Bamboo", base: "Dark Musk, Vetiver, Amber, Cedar" },
-        formats: ["Holiday Candle Bouquets (BND-003 & BND-004)"]
+        formats: ["Winter Gnome & Holy Family Candle Bouquets"]
       },
       {
         id: "egyptian-amber",
@@ -1204,7 +1212,7 @@
         intensity: 4,
         story: "Luxurious, grounding warmth wrapping rich golden amber and smooth sandalwood in delicate jasmine, creamy tonka bean, and natural patchouli essential oil.",
         notes: { top: "Light Jasmine, Airy Ozone", heart: "Tonka Bean, Leather, Sandalwood, Patchouli", base: "Golden Amber, Light & Dark Musk, Soft Powder" },
-        formats: ["Holiday Candle Bouquets (BND-005 & BND-006)", "Christmas Wonderland Candle"]
+        formats: ["Crimson Box & Nativity Manger Candle Bouquets", "Christmas Wonderland Candle"]
       },
       {
         id: "sea-salt-orchid",
@@ -1340,7 +1348,7 @@
       const liveItems = PRODUCTS.filter(p => p.available).sort((a, b) => (b.category === "diffusers" ? 1 : 0) - (a.category === "diffusers" ? 1 : 0));
       grid.innerHTML = liveItems.map(p => `
         <article class="hairline-card flex flex-col">
-          <div class="product-img-wrap cursor-pointer" onclick="openProductModal('${p.sku}')">
+          <div class="product-img-wrap cursor-pointer" onclick="openProductModal('${p.id}')">
             <img src="${ASSETS[p.images[0]]}" alt="${p.name}" loading="lazy" />
             <span class="absolute top-3 left-3 text-[10px] uppercase tracking-widest px-2.5 py-1 font-semibold"
                   style="background: var(--sage); color: #FFFDF9;">
@@ -1352,7 +1360,7 @@
               <div class="flex items-start justify-between gap-2">
                 <div>
                   <p class="text-[11px] uppercase tracking-widest" style="color: var(--gold);">${p.categoryLabel}</p>
-                  <h3 class="font-serif-display text-xl leading-snug mt-0.5 cursor-pointer hover:opacity-75" style="color: var(--ink);" onclick="openProductModal('${p.sku}')">${p.name}</h3>
+                  <h3 class="font-serif-display text-xl leading-snug mt-0.5 cursor-pointer hover:opacity-75" style="color: var(--ink);" onclick="openProductModal('${p.id}')">${p.name}</h3>
                 </div>
                 <span class="font-serif-display text-xl shrink-0" style="color: var(--ink);">$${p.price.toFixed(2)}</span>
               </div>
@@ -1360,7 +1368,7 @@
             </div>
             <div class="flex items-center gap-2 pt-1">
               <a href="${p.etsyUrl}" target="_blank" rel="noopener" class="btn-primary flex-1 text-center" style="padding:10px 12px;font-size:11px;text-decoration:none;">Shop on Etsy ↗</a>
-              <button type="button" onclick="openProductModal('${p.sku}')" class="btn-outline shrink-0" style="padding:10px 12px;font-size:11px;">Details</button>
+              <button type="button" onclick="openProductModal('${p.id}')" class="btn-outline shrink-0" style="padding:10px 12px;font-size:11px;">Details</button>
             </div>
           </div>
         </article>`).join("");
@@ -1372,7 +1380,7 @@
       const items = PRODUCTS.filter(p => p.featuredSculpted);
       grid.innerHTML = items.map(p => `
         <article class="hairline-card flex flex-col">
-          <div class="product-img-wrap cursor-pointer" onclick="openProductModal('${p.sku}')">
+          <div class="product-img-wrap cursor-pointer" onclick="openProductModal('${p.id}')">
             <img src="${ASSETS[p.images[0]]}" alt="${p.name}" loading="lazy" />
             <span class="absolute top-3 left-3 text-[10px] uppercase tracking-widest px-2.5 py-1 font-semibold"
                   style="background: rgba(255, 253, 249, 0.94); color: var(--ink); border: 1px solid var(--gold-hairline);">
@@ -1384,15 +1392,15 @@
             <div>
               <div class="flex items-start justify-between gap-3">
                 <div>
-                  <p class="text-[11px] uppercase tracking-widest" style="color: var(--gold);">${p.sku} · Gift-Boxed</p>
-                  <h3 class="font-serif-display text-2xl leading-snug mt-0.5 cursor-pointer hover:opacity-75" style="color: var(--ink);" onclick="openProductModal('${p.sku}')">${p.name}</h3>
+                  <p class="text-[11px] uppercase tracking-widest" style="color: var(--gold);">Sculpted Keepsake · Gift-Boxed</p>
+                  <h3 class="font-serif-display text-2xl leading-snug mt-0.5 cursor-pointer hover:opacity-75" style="color: var(--ink);" onclick="openProductModal('${p.id}')">${p.name}</h3>
                 </div>
                 <span class="text-[10px] uppercase tracking-widest px-2.5 py-1 shrink-0 mt-1" style="background: var(--ivory-deep); color: var(--gold); border: 1px solid var(--gold-hairline); font-weight: 600;">Coming Soon</span>
               </div>
               <p class="text-xs mt-2 leading-relaxed" style="color: var(--ink-soft);">${p.description}</p>
             </div>
             <div class="flex items-center gap-2 pt-1">
-              <button type="button" onclick="openProductModal('${p.sku}')" class="btn-outline w-full" style="padding:10px 14px;font-size:11px;">Preview Details</button>
+              <button type="button" onclick="openProductModal('${p.id}')" class="btn-outline w-full" style="padding:10px 14px;font-size:11px;">Preview Details</button>
             </div>
           </div>
         </article>`).join("");
@@ -1433,13 +1441,13 @@
 
         const actionsEl = p.available
           ? `<a href="${p.etsyUrl}" target="_blank" rel="noopener" class="btn-primary flex-1 text-center" style="padding:10px 14px;font-size:11px;text-decoration:none;">Shop on Etsy ↗</a>
-             <button type="button" onclick="openProductModal('${p.sku}')" class="btn-outline shrink-0" style="padding:10px 14px;font-size:11px;">Details</button>`
+             <button type="button" onclick="openProductModal('${p.id}')" class="btn-outline shrink-0" style="padding:10px 14px;font-size:11px;">Details</button>`
           : `<span class="flex-1 text-center text-[11px] uppercase tracking-widest py-2.5 px-3" style="background: var(--ivory-deep); color: var(--ink-muted); border: 1px solid var(--gold-hairline);">Coming Soon</span>
-             <button type="button" onclick="openProductModal('${p.sku}')" class="btn-outline shrink-0" style="padding:10px 14px;font-size:11px;">Details</button>`;
+             <button type="button" onclick="openProductModal('${p.id}')" class="btn-outline shrink-0" style="padding:10px 14px;font-size:11px;">Details</button>`;
 
         return `
           <article class="hairline-card flex flex-col">
-            <div class="product-img-wrap cursor-pointer" onclick="openProductModal('${p.sku}')">
+            <div class="product-img-wrap cursor-pointer" onclick="openProductModal('${p.id}')">
               <img src="${ASSETS[p.images[0]]}" alt="${p.name}" loading="lazy" />
               <span class="absolute top-3 left-3 text-[10px] uppercase tracking-widest px-2.5 py-1 font-semibold" style="${badgeStyle}">
                 ${p.available ? "Available Now" : p.badge}
@@ -1451,7 +1459,7 @@
                 <div class="flex items-start justify-between gap-3">
                   <div>
                     <p class="text-[11px] uppercase tracking-widest" style="color: var(--gold);">${p.categoryLabel}</p>
-                    <h3 class="font-serif-display text-2xl leading-snug mt-0.5 cursor-pointer hover:opacity-75" style="color: var(--ink);" onclick="openProductModal('${p.sku}')">${p.name}</h3>
+                    <h3 class="font-serif-display text-2xl leading-snug mt-0.5 cursor-pointer hover:opacity-75" style="color: var(--ink);" onclick="openProductModal('${p.id}')">${p.name}</h3>
                   </div>
                   ${statusEl}
                 </div>
@@ -1477,8 +1485,8 @@
     }
 
     // Product Quick-View Modal
-    function openProductModal(sku) {
-      const p = PRODUCTS.find(x => x.sku === sku);
+    function openProductModal(productId) {
+      const p = PRODUCTS.find(x => x.id === productId);
       if (!p) return;
       const thumbs = p.images.length > 1
         ? `<div class="flex gap-2.5 mt-3">${p.images.map((imgKey, idx) => `
@@ -1509,7 +1517,7 @@
                     class="absolute top-4 right-5 text-2xl leading-none cursor-pointer" style="background:none;border:none;color:var(--ink-muted);">×</button>
             <div class="space-y-4">
               <div>
-                <p class="eyebrow">${p.categoryLabel} · ${p.sku}</p>
+                <p class="eyebrow">${p.categoryLabel}</p>
                 <h3 id="modal-title" class="font-serif-display text-3xl mt-1" style="color: var(--ink);">${p.name}</h3>
                 <p class="text-sm mt-1" style="color: var(--ink-muted);">${p.subtitle}</p>
               </div>
@@ -1552,20 +1560,20 @@
     // Quiz Logic
     function getQuizMatch() {
       if (quizSpace === "car") {
-        return quizVibe === "fresh" ? "CAR-002" : "CAR-001";
+        return quizVibe === "fresh" ? "azura-car-freshener" : "sea-salt-orchid-car-freshener";
       }
       if (quizSpace === "linen") {
-        if (quizVibe === "fresh") return "SPR-001";
-        if (quizVibe === "floral") return "SPR-002";
-        return "SPR-003";
+        if (quizVibe === "fresh") return "azura-room-spray";
+        if (quizVibe === "floral") return "black-violet-saffron-room-spray";
+        return "sea-salt-orchid-room-spray";
       }
       if (quizSpace === "gift") {
-        return quizVibe === "holiday" ? "BND-005" : "BND-001";
+        return quizVibe === "holiday" ? "crimson-box-holiday-bouquet" : "signature-soy-candle-trio";
       }
-      if (quizVibe === "coastal") return "SPR-003";
-      if (quizVibe === "fresh") return "SPR-001";
-      if (quizVibe === "holiday") return "BND-003";
-      return "CND-002";
+      if (quizVibe === "coastal") return "sea-salt-orchid-room-spray";
+      if (quizVibe === "fresh") return "azura-room-spray";
+      if (quizVibe === "holiday") return "winter-gnome-reindeer-bouquet";
+      return "jasmine-black-sea-candle";
     }
 
     function renderQuizResult() {
@@ -1582,7 +1590,7 @@
         btn.style.boxShadow = active ? "inset 0 0 0 1px var(--gold)" : "none";
       });
 
-      const p = PRODUCTS.find(x => x.sku === getQuizMatch());
+      const p = PRODUCTS.find(x => x.id === getQuizMatch());
       const cta = p.available
         ? `<a href="${p.etsyUrl}" target="_blank" rel="noopener" class="btn-primary flex-1 text-center" style="padding:10px 14px;font-size:11px;text-decoration:none;">Shop on Etsy · $${p.price.toFixed(2)} ↗</a>`
         : `<span class="flex-1 text-center text-[11px] uppercase tracking-widest py-2.5 px-3" style="background: var(--surface); color: var(--gold); border: 1px solid var(--gold-hairline); font-weight: 600;">Coming Soon</span>`;
@@ -1597,7 +1605,7 @@
         <p class="text-xs mt-3 leading-relaxed" style="color: var(--ink-soft);">${p.description}</p>
         <div class="flex gap-2 mt-4">
           ${cta}
-          <button type="button" onclick="openProductModal('${p.sku}')" class="btn-outline" style="padding:10px 14px;font-size:11px;">View Notes</button>
+          <button type="button" onclick="openProductModal('${p.id}')" class="btn-outline" style="padding:10px 14px;font-size:11px;">View Notes</button>
         </div>`;
     }
 
