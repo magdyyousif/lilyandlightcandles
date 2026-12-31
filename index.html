@@ -531,7 +531,7 @@
       <!-- Filter Controls -->
       <div class="mt-10 space-y-4">
         <div class="flex items-center justify-start sm:justify-center gap-6 sm:gap-8 overflow-x-auto no-scrollbar pb-1" style="border-bottom: 1px solid var(--gold-hairline);" id="category-tabs" role="tablist">
-          <button class="cat-tab active" data-cat="all" role="tab">All (21)</button>
+          <button class="cat-tab active" data-cat="all" role="tab">All (22)</button>
           <button class="cat-tab" data-cat="available" role="tab">Available Now (4)</button>
           <button class="cat-tab" data-cat="sculpted-candles" role="tab">Sculpted Candles (6)</button>
           <button class="cat-tab" data-cat="holiday-bouquets" role="tab">Holiday Bouquets</button>
@@ -795,6 +795,14 @@
   "car_seasalt_mirror": "./assets/car_seasalt_mirror.webp",
   "car_seasalt_studio": "./assets/car_seasalt_studio.webp",
   "crest": "./assets/crest.webp",
+  "dif_amber_copal": "./assets/dif_amber_copal.webp",
+  "dif_amber_jasmine": "./assets/dif_amber_jasmine.webp",
+  "dif_amber_seasalt": "./assets/dif_amber_seasalt.webp",
+  "dif_amber_sunwashed": "./assets/dif_amber_sunwashed.webp",
+  "dif_frosted_copal": "./assets/dif_frosted_copal.webp",
+  "dif_frosted_jasmine": "./assets/dif_frosted_jasmine.webp",
+  "dif_frosted_seasalt": "./assets/dif_frosted_seasalt.webp",
+  "dif_frosted_sunwashed": "./assets/dif_frosted_sunwashed.webp",
   "diffuser_seasalt": "./assets/diffuser_seasalt.webp",
   "hero_collection": "./assets/hero_collection.webp",
   "hero_trio": "./assets/hero_trio.webp",
@@ -1105,20 +1113,36 @@
         description: "A timeless ivory rose bouquet that never wilts—hand-poured with pure plant-based coconut-soy wax and nestled in soft crinkle paper inside our scalloped L&L window gift box."
       },
       {
-        sku: "DIF-002",
-        name: "Sea Salt & Orchid Reed Diffuser",
-        subtitle: "Artisan Flame-Free Diffuser · 5.6 fl oz",
+        sku: "DIF-004",
+        name: "Square Amber Glass Reed Diffuser",
+        subtitle: "Brushed Gold Collar · 4 Clean Scents · 6 fl oz (177 ml)",
+        category: "diffusers",
+        categoryLabel: "Reed Diffuser",
+        mood: "warm",
+        price: null,
+        available: false,
+        badge: "4 Signature Scents",
+        etsyUrl: "https://www.etsy.com/shop/LilyAndLightCandles",
+        images: ["dif_amber_sunwashed", "dif_amber_jasmine", "dif_amber_seasalt", "dif_amber_copal"],
+        notes: { top: "Sunwashed · Jasmine", heart: "Sea Salt & Orchid · White Copal & Bergamot", base: "Plant-Derived Biodegradable Base · Natural Reeds" },
+        highlights: ["100% DPG-Free, Silicone-Free, Phthalate-Free & Paraben-Free", "100% biodegradable carrier base made from >50% renewable plant resources", "VOC-compliant in all 50 US states · Essential-oil-infused fragrances", "Heavy square amber glass vessel with brushed gold collar & rattan reeds (6 fl oz)"],
+        description: "Warm, effortless flame-free home fragrance in a sculptural heavy square amber glass bottle finished with a brushed gold collar. Available in 4 signature clean scents—Sunwashed, Jasmine, Sea Salt & Orchid, and White Copal & Bergamot (sold individually)."
+      },
+      {
+        sku: "DIF-005",
+        name: "Round Frosted Glass Reed Diffuser",
+        subtitle: "Matte Apothecary Vessel · 4 Clean Scents · 6 fl oz (177 ml)",
         category: "diffusers",
         categoryLabel: "Reed Diffuser",
         mood: "coastal",
         price: null,
         available: false,
-        badge: "Flame-Free",
+        badge: "4 Signature Scents",
         etsyUrl: "https://www.etsy.com/shop/LilyAndLightCandles",
-        images: ["diffuser_seasalt"],
-        notes: { top: "Sea Salt, Ozone", heart: "Orchid, Jasmine, Lily of the Valley", base: "Soft Wood, Tonka Bean" },
-        highlights: ["DPG-Free & Phthalate-Free plant carrier", "Continuous 24/7 flame-free fragrance", "Includes natural rattan reeds (166 ml)", "Ideal for bathrooms, offices & entryways"],
-        description: "Effortless continuous fragrance with zero flame required. Flip the rattan reeds every week or two to refresh the serene coastal orchid bouquet."
+        images: ["dif_frosted_seasalt", "dif_frosted_sunwashed", "dif_frosted_jasmine", "dif_frosted_copal"],
+        notes: { top: "Sea Salt & Orchid · Sunwashed", heart: "Jasmine · White Copal & Bergamot", base: "Plant-Derived Biodegradable Base · Natural Reeds" },
+        highlights: ["100% DPG-Free, Silicone-Free, Phthalate-Free & Paraben-Free", "100% biodegradable carrier base made from >50% renewable plant resources", "VOC-compliant in all 50 US states · Smooth capillary scent throw", "Velvety round frosted matte glass vessel with natural rattan reeds (6 fl oz)"],
+        description: "Calm, spa-inspired minimalism meets continuous flame-free fragrance. Hand-poured into a velvety round frosted matte glass bottle in your choice of Sea Salt & Orchid, Sunwashed, Jasmine, or White Copal & Bergamot (sold individually)."
       },
       {
         sku: "BND-001",
@@ -1188,8 +1212,35 @@
         family: "Coastal Spa Floral",
         intensity: 4,
         story: "Our most-loved everyday sanctuary scent—smooth, airy, and luminous like sunlit linen drifting beside a quiet ocean terrace.",
-        notes: { top: "Sea Salt, Ozone", heart: "White Orchid, Jasmine, Lily of the Valley", base: "Light Wood, Tonka Bean" },
-        formats: ["Room Spray", "Car Freshener", "Reed Diffuser", "Soy Candle"]
+        notes: { top: "Sea Salt, Ozone", heart: "White Orchid, Jasmine, Green Leaves", base: "Light Wood, Tonka Bean" },
+        formats: ["Room Spray", "Car Freshener", "Amber & Frosted Reed Diffusers (Coming Soon)"]
+      },
+      {
+        id: "sunwashed",
+        name: "Sunwashed",
+        family: "Bright Citrus & Warm Cotton",
+        intensity: 3,
+        story: "Sun-drenched warmth inspired by crisp morning air—sparkling citrus and cotton blossom softened with subtle coconut, dry woods, and natural orange, grapefruit & juniper essential oils.",
+        notes: { top: "Petitgrain, Sweet Orange, Grapefruit", heart: "Cotton Blossom, Subtle Coconut", base: "Dry Wood, Clean Powder, Soft Musk" },
+        formats: ["Amber & Frosted Reed Diffusers (Coming Soon)"]
+      },
+      {
+        id: "jasmine",
+        name: "Jasmine",
+        family: "Pure Luminous White Floral",
+        intensity: 4,
+        story: "Captivating, pure white jasmine blossoms in full bloom—timeless, serene, and refined botanical elegance infused with natural essential oils.",
+        notes: { top: "Fresh Green Petals, Morning Dew", heart: "Pure White Jasmine Blossoms", base: "Soft Botanical Musk" },
+        formats: ["Amber & Frosted Reed Diffusers (Coming Soon)"]
+      },
+      {
+        id: "white-copal-bergamot",
+        name: "White Copal & Bergamot",
+        family: "Serene Citrus, Resin & Woods",
+        intensity: 4,
+        story: "Uplifting, tranquil, and subtly grounding—bright Italian bergamot and lemon drifting over softly resinous white copal, velvety heliotrope, earthy patchouli, and creamy tonka bean.",
+        notes: { top: "Italian Bergamot, Crisp Lemon", heart: "White Copal Resin, Velvety Heliotrope", base: "Earthy Patchouli, Creamy Tonka Bean" },
+        formats: ["Amber & Frosted Reed Diffusers (Coming Soon)"]
       },
       {
         id: "azure",
@@ -1219,15 +1270,6 @@
         formats: ["Soy Candle", "Signature Trio"]
       },
       {
-        id: "sunwashed",
-        name: "Sunwashed",
-        family: "Fresh Botanical Cotton",
-        intensity: 3,
-        story: "Pure, sun-dried crispness reminiscent of freshly laundered linen warmed by an afternoon breeze.",
-        notes: { top: "Lemon Verbena, Fresh Air", heart: "Cotton Blossom, White Lily", base: "Soft Cedar, Clean Musk" },
-        formats: ["Reed Diffuser (Coming Soon)"]
-      },
-      {
         id: "christmas-wonderland",
         name: "Christmas Wonderland",
         family: "Festive Egyptian Amber & Fir",
@@ -1241,7 +1283,7 @@
     const FAQS = [
       {
         q: "What makes Lily & Light low-chemical and cleaner than typical fragrances?",
-        a: "We leave out the harsh fillers found in mass-market home fragrance. Our candles are poured with 100% natural soy wax (zero paraffin or dyes), our room sprays are completely alcohol-free and aerosol-free, and our reed diffusers and car fresheners are phthalate-free, paraben-free, and DPG-free."
+        a: "We leave out the harsh fillers found in mass-market home fragrance. Our candles are poured with 100% plant-based wax (zero paraffin or dyes), our room sprays are water-based, alcohol-free, and aerosol-free, and our reed diffusers use a 100% biodegradable, plant-derived carrier base that is DPG-free, silicone-free, phthalate-free, paraben-free, and VOC-compliant in all 50 US states."
       },
       {
         q: "How do I get the longest, cleanest burn from my soy candle?",
